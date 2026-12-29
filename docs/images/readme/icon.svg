@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Type-safe navigation in Compose</title>
+  <defs>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#773AA6"/>
+      <stop offset="1" stop-color="#243279"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="30" fill="url(#tile)"/>
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 31h-5q-9 0-9 9v14q0 10-10 10 10 0 10 10v14q0 9 9 9h5M83 31h5q9 0 9 9v14q0 10 10 10-10 0-10 10v14q0 9-9 9h-5"/>
+    <path d="M47 64h34M70 53l11 11-11 11" stroke="#94F5DF"/>
+  </g>
+</svg>
